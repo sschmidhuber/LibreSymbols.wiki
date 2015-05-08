@@ -14,4 +14,4 @@ LibreSymbols uses a LibreOffice internal format for its content. Every theme of 
 ## Draw symbols
 
 * All symbols have to be aligned to a 0.25 cm grid.
-* If the symbol has pins, e. g. electric symbols, every pin needs to be provided with an glue point.
+* If the symbol has pins, e. g. electric symbols, every pin needs to be provided with a glue point.
